@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verifikasi Akses Spreadsheet</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 100px; background-color: #f4f4f9; }
+        .box { inline-size: 300px; margin: 0 auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        input[type="password"] { inline-size: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+        button { background-color: #27ae60; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; inline-size: 100%; }
+        button:hover { background-color: #219653; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h3>Masukkan Password</h3>
+        <input type="password" id="pass" placeholder="Password Disini">
+        <button onclick="cekPassword()">Buka Spreadsheet</button>
+    </div>
+
+    <script>
+        function cekPassword() {
+            var pw = document.getElementById("pass").value;
+            // GANTI "KODE123" dengan password Anda
+            // GANTI "URL_GOOGLE_SHEETS_ANDA" dengan link Google Sheets Anda
+            if (pw === "KODE123") {
+                window.location.href = "https://docs.google.com/spreadsheets/d/1yADXVtOpyHDSm0Tw5jV06QSLVax1fjcqSOSCyCibYeU/edit?usp=sharing";
+            } else {
+                alert("Password salah! Akses ditolak.");
+            }
+        }
+    </script>
+</body>
+</html>
